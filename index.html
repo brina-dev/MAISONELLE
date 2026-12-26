@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MAISONELLE - Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Allison&family=Urbanist:wght@300;400;500;700&display=swap" rel="stylesheet" />
+    <style>
+      body {
+        background: #fbf8f5;
+        color: #2b1f1a;
+        font-family: Urbanist, Arial, sans-serif;
+      }
+      h1,
+      h2,
+      h3 {
+        font-weight: 500;
+        letter-spacing: -0.02em;
+      }
+      .script {
+        font-family: Allison, cursive;
+        color: #a4432f;
+        font-size: 3.2rem;
+        line-height: 1;
+      }
+      .top {
+        background: #ecdfd3;
+      }
+      .menu {
+        background: #ffffff99;
+        border-radius: 14px;
+        padding: 0.7rem 1.2rem;
+      }
+      .menu a {
+        color: #2b1f1a;
+        text-decoration: none;
+      }
+      .pill {
+        border: 1px solid #2b1f1a;
+        border-radius: 99px;
+        padding: 0.65rem 1.5rem;
+        color: #2b1f1a;
+        text-decoration: none;
+        background: transparent;
+        display: inline-block;
+      }
+      .pill:hover {
+        background: #2b1f1a;
+        color: #fff;
+      }
+      .hero h1 {
+        font-size: clamp(2.6rem, 7vw, 4.8rem);
+        line-height: 1.02;
+      }
+      .photo {
+        position: relative;
+        background: linear-gradient(145deg, #e3cbb8, #a9775f);
+        overflow: hidden;
+      }
+      .photo img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .arch {
+        height: 460px;
+        border-radius: 240px 240px 24px 24px;
+      }
+      .giant {
+        font-size: clamp(3.5rem, 15vw, 13rem);
+        line-height: 1;
+        text-align: center;
+        color: #2b1f1a14;
+        font-weight: 700;
+        white-space: nowrap;
+        overflow: hidden;
+      }
+      .tile {
+        height: 330px;
+        border-radius: 18px;
+        transition: transform 0.25s;
+      }
+      .tile:hover {
+        transform: translateY(-8px);
+      }
+      .tile .label {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        padding: 3rem 1.25rem 1.25rem;
+        color: #fff;
+        background: linear-gradient(transparent, #2b1f1acc);
+      }
+      .row-item {
+        border-top: 1px solid #2b1f1a33;
+        padding: 1.3rem 0;
+      }
+      .form-box {
+        background: #fff;
+        border: 1px solid #ecdfd3;
+        border-radius: 20px;
+      }
+      .form-control,
+      .form-select {
+        border-radius: 10px;
+        padding: 0.7rem 0.9rem;
+      }
+      footer {
+        background: #2b1f1a;
+        color: #ecdfd3;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="top hero">
+      <div class="container pt-3">
+        <nav class="menu d-flex justify-content-between align-items-center">
+          <a class="fs-4 fw-bold" href="index.html">MAISONELLE</a>
+          <div class="d-flex gap-3"><a href="#services">Services</a><a href="booking.html">Booking</a></div>
+        </nav>
+      </div>
+      <div class="container pt-5">
+        <div class="row align-items-center g-4">
+          <div class="col-md-6">
+            <div class="script">gentle care</div>
+            <h1>Your glow,<br />your own way</h1>
+            <p class="lead my-4">Hair, nails and makeup made with love, from a hobby that grew into a little studio.</p>
+            <a class="pill" href="booking.html">Book an appointment</a>
+          </div>
+          <div class="col-md-6">
+            <div class="photo arch"><img src="hero.jpg" alt="Salon Ayu look" onerror="this.remove()" /></div>
+          </div>
+        </div>
+      </div>
+      <div class="giant mt-3">beauty studio</div>
+    </header>
+    <main class="container py-5">
+      <h2 class="text-center display-6 mb-4">Little moments of<br />looking your best</h2>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="photo tile">
+            <img src="hair.jpg" alt="Hair Care" onerror="this.remove()" />
+            <div class="label">
+              <h3 class="h4">Hair Care</h3>
+              <p class="mb-0">Fresh cuts and relaxing treatments.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="photo tile">
+            <img src="nails.jpg" alt="Nail Art" onerror="this.remove()" />
+            <div class="label">
+              <h3 class="h4">Nail Art</h3>
+              <p class="mb-0">Designs that match your mood.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="photo tile">
+            <img src="makeup.jpg" alt="Makeup" onerror="this.remove()" />
+            <div class="label">
+              <h3 class="h4">Makeup</h3>
+              <p class="mb-0">Soft looks for your special day.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <section id="services" class="pt-5 mx-auto" style="max-width: 760px">
+        <div class="text-center script">our menu</div>
+        <h2 class="text-center mb-4">Services &amp; Prices</h2>
+        <div class="row-item d-flex justify-content-between align-items-center gap-3">
+          <div>
+            <h3 class="h4 mb-1">Haircut</h3>
+            <p class="mb-0 text-muted">Cut and blow-dry to suit your face shape.</p>
+          </div>
+          <div class="text-end">
+            <div class="fw-bold mb-2 text-nowrap">IDR 50,000</div>
+            <a class="pill btn-sm py-1 px-3 text-nowrap" href="booking.html">Book</a>
+          </div>
+        </div>
+        <div class="row-item d-flex justify-content-between align-items-center gap-3">
+          <div>
+            <h3 class="h4 mb-1">Creambath</h3>
+            <p class="mb-0 text-muted">Hair treatment with a head massage.</p>
+          </div>
+          <div class="text-end">
+            <div class="fw-bold mb-2 text-nowrap">IDR 75,000</div>
+            <a class="pill btn-sm py-1 px-3 text-nowrap" href="booking.html">Book</a>
+          </div>
+        </div>
+        <div class="row-item d-flex justify-content-between align-items-center gap-3">
+          <div>
+            <h3 class="h4 mb-1">Nail Art</h3>
+            <p class="mb-0 text-muted">Nail decoration in the design you choose.</p>
+          </div>
+          <div class="text-end">
+            <div class="fw-bold mb-2 text-nowrap">IDR 100,000</div>
+            <a class="pill btn-sm py-1 px-3 text-nowrap" href="booking.html">Book</a>
+          </div>
+        </div>
+        <div class="row-item d-flex justify-content-between align-items-center gap-3">
+          <div>
+            <h3 class="h4 mb-1">Graduation Makeup</h3>
+            <p class="mb-0 text-muted">Natural, long-lasting makeup.</p>
+          </div>
+          <div class="text-end">
+            <div class="fw-bold mb-2 text-nowrap">IDR 250,000</div>
+            <a class="pill btn-sm py-1 px-3 text-nowrap" href="booking.html">Book</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="text-center py-4 small">MAISONELLE &middot; Open daily 09:00-19:00 &middot; MIS Practicum Project</footer>
+  </body>
+</html>
